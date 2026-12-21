@@ -1,0 +1,252 @@
+[
+ {
+  "name": "home",
+  "category": "ui",
+  "component": "Home"
+ },
+ {
+  "name": "menu",
+  "category": "ui",
+  "component": "Menu"
+ },
+ {
+  "name": "x-close",
+  "category": "ui",
+  "component": "XClose"
+ },
+ {
+  "name": "check",
+  "category": "ui",
+  "component": "Check"
+ },
+ {
+  "name": "plus",
+  "category": "ui",
+  "component": "Plus"
+ },
+ {
+  "name": "search",
+  "category": "ui",
+  "component": "Search"
+ },
+ {
+  "name": "settings",
+  "category": "ui",
+  "component": "Settings"
+ },
+ {
+  "name": "user",
+  "category": "ui",
+  "component": "User"
+ },
+ {
+  "name": "users",
+  "category": "ui",
+  "component": "Users"
+ },
+ {
+  "name": "bell",
+  "category": "ui",
+  "component": "Bell"
+ },
+ {
+  "name": "heart",
+  "category": "ui",
+  "component": "Heart"
+ },
+ {
+  "name": "star",
+  "category": "ui",
+  "component": "Star"
+ },
+ {
+  "name": "edit",
+  "category": "ui",
+  "component": "Edit"
+ },
+ {
+  "name": "trash",
+  "category": "ui",
+  "component": "Trash"
+ },
+ {
+  "name": "download",
+  "category": "ui",
+  "component": "Download"
+ },
+ {
+  "name": "upload",
+  "category": "ui",
+  "component": "Upload"
+ },
+ {
+  "name": "share",
+  "category": "ui",
+  "component": "Share"
+ },
+ {
+  "name": "filter",
+  "category": "ui",
+  "component": "Filter"
+ },
+ {
+  "name": "chevron-down",
+  "category": "ui",
+  "component": "ChevronDown"
+ },
+ {
+  "name": "arrow-right",
+  "category": "ui",
+  "component": "ArrowRight"
+ },
+ {
+  "name": "layout-dashboard",
+  "category": "ui",
+  "component": "LayoutDashboard"
+ },
+ {
+  "name": "eye",
+  "category": "ui",
+  "component": "Eye"
+ },
+ {
+  "name": "grid",
+  "category": "ui",
+  "component": "Grid"
+ },
+ {
+  "name": "list",
+  "category": "ui",
+  "component": "List"
+ },
+ {
+  "name": "more-horizontal",
+  "category": "ui",
+  "component": "MoreHorizontal"
+ },
+ {
+  "name": "mail",
+  "category": "communication",
+  "component": "Mail"
+ },
+ {
+  "name": "send",
+  "category": "communication",
+  "component": "Send"
+ },
+ {
+  "name": "message-circle",
+  "category": "communication",
+  "component": "MessageCircle"
+ },
+ {
+  "name": "phone",
+  "category": "communication",
+  "component": "Phone"
+ },
+ {
+  "name": "video",
+  "category": "communication",
+  "component": "Video"
+ },
+ {
+  "name": "at-sign",
+  "category": "communication",
+  "component": "AtSign"
+ },
+ {
+  "name": "shopping-cart",
+  "category": "commerce",
+  "component": "ShoppingCart"
+ },
+ {
+  "name": "shopping-bag",
+  "category": "commerce",
+  "component": "ShoppingBag"
+ },
+ {
+  "name": "store",
+  "category": "commerce",
+  "component": "Store"
+ },
+ {
+  "name": "tag",
+  "category": "commerce",
+  "component": "Tag"
+ },
+ {
+  "name": "credit-card",
+  "category": "commerce",
+  "component": "CreditCard"
+ },
+ {
+  "name": "wallet",
+  "category": "commerce",
+  "component": "Wallet"
+ },
+ {
+  "name": "receipt",
+  "category": "commerce",
+  "component": "Receipt"
+ },
+ {
+  "name": "truck",
+  "category": "commerce",
+  "component": "Truck"
+ },
+ {
+  "name": "gift",
+  "category": "commerce",
+  "component": "Gift"
+ },
+ {
+  "name": "bar-chart",
+  "category": "charts",
+  "component": "BarChart"
+ },
+ {
+  "name": "line-chart",
+  "category": "charts",
+  "component": "LineChart"
+ },
+ {
+  "name": "pie-chart",
+  "category": "charts",
+  "component": "PieChart"
+ },
+ {
+  "name": "trending-up",
+  "category": "charts",
+  "component": "TrendingUp"
+ },
+ {
+  "name": "activity",
+  "category": "charts",
+  "component": "Activity"
+ },
+ {
+  "name": "target",
+  "category": "charts",
+  "component": "Target"
+ },
+ {
+  "name": "lock",
+  "category": "security",
+  "component": "Lock"
+ },
+ {
+  "name": "shield-check",
+  "category": "security",
+  "component": "ShieldCheck"
+ },
+ {
+  "name": "file-text",
+  "category": "files",
+  "component": "FileText"
+ },
+ {
+  "name": "calendar",
+  "category": "misc",
+  "component": "Calendar"
+ }
+]
